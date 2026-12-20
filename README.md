@@ -1,6 +1,5 @@
 # ASCII 3D Screensaver
 
-![demo](demo.gif)
 
 Um screensaver simples feito em Python que carrega arquivos `.obj` e renderiza o modelo 3D girando em arte ASCII dentro de uma janela 800x600, com relógio no canto da tela.
 
@@ -11,3 +10,5 @@ Um screensaver simples feito em Python que carrega arquivos `.obj` e renderiza o
 - A cada frame, aplica rotação nos eixos X e Y e projeta os pontos 3D em uma grade 2D.
 - Um *z-buffer* garante que a parte da frente do objeto tampe a parte de trás.
 - A profundidade de cada ponto define o caractere ASCII usado (`.,-~:;=!*#$@`), criando efeito de luz e sombra.
+
+![demo](demo.gif)
